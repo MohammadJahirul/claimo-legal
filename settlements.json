@@ -1,0 +1,1742 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-23",
+  "settlements": [
+    {
+      "id": "john-deere-repair-services-antitrust-2026",
+      "title": "John Deere Repair Services Settlement",
+      "defendant": "Deere & Company (John Deere)",
+      "category": "antitrust",
+      "summary": "The lawsuit alleges John Deere withheld repair tools for its large agricultural equipment from owners and independent repair shops, so customers had to use authorized dealers and paid more for repairs than they should have. John Deere denies any wrongdoing.",
+      "who_qualifies": "People and businesses that bought repair services for John Deere large agricultural equipment (such as 6000-9000 series tractors, combines, cotton pickers, sugarcane harvesters, planters and sprayers) from John Deere or its authorized dealers in the United States during the class period. Factory-warranty repairs are not eligible for payment.",
+      "qualifying_period_text": "Repair services purchased between January 10, 2018 and May 18, 2026",
+      "qualifying_start": "2018-01-10",
+      "qualifying_end": "2026-05-18",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "Claims use the Notice ID and Confirmation Code from the mailed or emailed notice; if your repairs are not in John Deere's data you must provide repair records or documentation.",
+      "payout_text": "Pro rata share of the net settlement fund from $99 million in cash, based on the labor hours dealers spent repairing the claimant's qualifying equipment; the exact amount per claimant is not yet known.",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": 99000000,
+      "claim_deadline": "2026-12-31",
+      "final_hearing": "2027-01-19",
+      "claim_url": "https://www.deererepairsettlement.com/submit-claim",
+      "source_url": "https://www.deererepairsettlement.com/",
+      "administrator": "Angeion Group",
+      "court_case": "In re Deere & Company Repair Services Antitrust Litigation, Case No. 3:22-cv-50188, MDL No. 3030, United States District Court for the Northern District of Illinois, Western Division",
+      "brands": [
+        "John Deere"
+      ],
+      "tags": [
+        "fees-pricing"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "puffy-mattress-pricing-california-2027",
+      "title": "Puffy Mattress Discount Pricing Settlement (California)",
+      "defendant": "Puffy LLC",
+      "category": "retail-pricing",
+      "summary": "The lawsuit alleges Puffy deceptively advertised discounts on mattresses sold on Puffy.com. Puffy denies any liability or wrongdoing.",
+      "who_qualifies": "People who, while in California, bought one or more mattresses advertised at a discount on Puffy.com during the class period. Membership is determined from Puffy's records; full-price, cancelled and fully refunded orders are excluded.",
+      "qualifying_period_text": "Purchases on Puffy.com from July 29, 2021 to August 28, 2026",
+      "qualifying_start": "2021-07-29",
+      "qualifying_end": "2026-08-28",
+      "states": [
+        "CA"
+      ],
+      "proof_required": "none",
+      "proof_note": "No receipts: eligibility comes from Puffy's order records. A claim form is needed only to get cash; otherwise a $110 Puffy.com store credit per order is issued automatically.",
+      "payout_text": "$110 per qualifying mattress order, paid as cash (check or electronic payment) if a claim form is submitted, or as Puffy.com store credit automatically.",
+      "payout_min_usd": 110,
+      "payout_max_usd": null,
+      "fund_usd": null,
+      "claim_deadline": "2027-01-05",
+      "final_hearing": "2027-02-19",
+      "claim_url": "https://www.californiamattresspricingsettlement.com/submit-claim",
+      "source_url": "https://www.californiamattresspricingsettlement.com/",
+      "administrator": "Angeion Group",
+      "court_case": "Webb v. Puffy LLC, Case No. 26CU036340N, Superior Court of the State of California for the County of San Diego",
+      "brands": [
+        "Puffy"
+      ],
+      "tags": [
+        "online-shopping",
+        "fees-pricing",
+        "household"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "seatgeek-nevada-ticket-fees-2027",
+      "title": "SeatGeek Nevada Ticket Fee Settlement",
+      "defendant": "SeatGeek, Inc.",
+      "category": "subscriptions-fees",
+      "summary": "The case alleges SeatGeek did not show the total price of tickets to Nevada events, including fees, before the tickets were selected for purchase, in violation of Nevada ticket resale and deceptive trade practices laws. SeatGeek denies the allegations.",
+      "who_qualifies": "People who bought electronic tickets to events in Nevada on seatgeek.com or the SeatGeek mobile app from November 7, 2020 through May 12, 2025 and were charged fees.",
+      "qualifying_period_text": "Purchases from November 7, 2020 through May 12, 2025",
+      "qualifying_start": "2020-11-07",
+      "qualifying_end": "2025-05-12",
+      "states": [
+        "NV"
+      ],
+      "proof_required": "none",
+      "proof_note": null,
+      "payout_text": "Pro rata share of the $7,750,000 Settlement Fund, based on the total amount of fees SeatGeek retained from your purchase.",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": 7750000,
+      "claim_deadline": "2027-01-05",
+      "final_hearing": "2027-01-12",
+      "claim_url": "https://www.seatgeekticketfeessettlement.com/",
+      "source_url": "https://www.seatgeekticketfeessettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Mars Carbonell v. SeatGeek, Inc., Case No. 2:24-cv-02087-APG-NJK, U.S. District Court, District of Nevada",
+      "brands": [
+        "SeatGeek"
+      ],
+      "tags": [
+        "tickets-events",
+        "fees-pricing"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "expressvpn-auto-renewal-california-2026",
+      "title": "ExpressVPN Automatic Renewal Settlement (California)",
+      "defendant": "Express Technologies, Ltd. (ExpressVPN)",
+      "category": "subscriptions-fees",
+      "summary": "The lawsuit alleges that ExpressVPN's automatic renewal practices violated California consumer protection statutes. ExpressVPN denies any wrongdoing and says it has always complied with the law.",
+      "who_qualifies": "People who bought an automatically renewing ExpressVPN subscription and paid at least one auto-renewal charge between September 15, 2022 and June 13, 2025 while living in California.",
+      "qualifying_period_text": "Auto-renewal charge paid between September 15, 2022 and June 13, 2025",
+      "qualifying_start": "2022-09-15",
+      "qualifying_end": "2025-06-13",
+      "states": [
+        "CA"
+      ],
+      "proof_required": "required",
+      "proof_note": "The claim form is opened with the Notice ID from the email or postcard notice; no other documents are mentioned.",
+      "payout_text": "Cash payment of up to twice your total subscription charges during the class period (actual payment may be less); former subscribers as of September 9, 2026 also receive a Credit Voucher",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": null,
+      "claim_deadline": "2027-01-12",
+      "final_hearing": "2027-02-19",
+      "claim_url": "https://www.marinvpnsettlement.com/claim",
+      "source_url": "https://www.marinvpnsettlement.com/",
+      "administrator": "Fidexis",
+      "court_case": "Marin et al. v. Express Technologies, Ltd., Case No. 26CU028651N, Superior Court of the State of California, County of San Diego",
+      "brands": [
+        "ExpressVPN"
+      ],
+      "tags": [
+        "subscriptions",
+        "apps-software"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "woodloch-pines-resort-data-breach-2024",
+      "title": "Woodloch Pines Data Incident Settlement",
+      "defendant": "Woodloch Pines, Inc.; Woodloch Spa Resort, LP d/b/a The Lodge at Woodloch; The Woodloch Lodge and Spa, LLC",
+      "category": "data-breach",
+      "summary": "The lawsuit alleges that a May 2024 cyberattack on Woodloch's computer systems exposed files with personal information such as names, Social Security numbers, payment card and medical information. Woodloch denies it did anything wrong.",
+      "who_qualifies": "Living individuals in the United States whose private information was implicated in the May 2024 Woodloch data incident; people who got a postcard notice are in Woodloch's records as class members.",
+      "qualifying_period_text": "Data incident in May 2024",
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "The online claim form needs the LoginID and PIN from the notice sent to class members. The $60 alternative cash payment needs no proof or explanation; documented losses up to $3,500 need proof.",
+      "payout_text": "Documented losses up to $3,500, or instead a one-time $60 alternative cash payment. Two years of CyEx Financial Shield Complete credit monitoring.",
+      "payout_min_usd": 60,
+      "payout_max_usd": 3500,
+      "fund_usd": null,
+      "claim_deadline": "2027-01-13",
+      "final_hearing": "2027-02-24",
+      "claim_url": "https://woodlochsettlement.com/form/claim/",
+      "source_url": "https://woodlochsettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "In re: Woodloch Pines Data Breach Litigation, Case No. 594-CV-2024, Court of Common Pleas of Wayne County, Pennsylvania",
+      "brands": [
+        "Woodloch Pines",
+        "The Lodge at Woodloch"
+      ],
+      "tags": [
+        "data-breach",
+        "hotels"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "ford-transit-trail-2027",
+      "title": "Ford Transit Trail Settlement",
+      "defendant": "Ford Motor Company",
+      "category": "auto",
+      "summary": "The lawsuit alleges the Transit Trail package on certain Ford vans does not leave enough clearance for the tires inside the wheel wells under some driving conditions. Ford denies wrongdoing and agreed to settle.",
+      "who_qualifies": "The original owner or lessee who bought or leased a new model year 2023 or 2024 Ford Transit Trail before June 1, 2024 for personal, family or household use, and who has not already received compensation or a repurchase from Ford for the vehicle.",
+      "qualifying_period_text": "New vehicle purchased or leased before June 1, 2024",
+      "qualifying_start": null,
+      "qualifying_end": "2024-05-31",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "Requires a completed IRS Form W-9 and proof of original ownership or lease, such as the purchase or lease agreement showing the VIN and date.",
+      "payout_text": "$6,000 Payment per Class Vehicle.",
+      "payout_min_usd": 6000,
+      "payout_max_usd": 6000,
+      "fund_usd": null,
+      "claim_deadline": "2027-01-15",
+      "final_hearing": "2027-03-16",
+      "claim_url": "https://www.fordtransittrailsettlement.com/",
+      "source_url": "https://www.fordtransittrailsettlement.com/",
+      "administrator": "Epiq",
+      "court_case": "Provo et al v. Ford Motor Company, Case No. 1:25-cv-00569, U.S. District Court for the District of Delaware",
+      "brands": [
+        "Ford",
+        "Ford Transit Trail"
+      ],
+      "tags": [
+        "car"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "retina-consultants-of-america-web-tracking-2026",
+      "title": "Retina Consultants of America Website Tracking Settlement",
+      "defendant": "Retina Group, Inc. d/b/a Retina Consultants of America, Illinois Retina Associates, PLLC and Northern California Advanced Surgery Center, LP",
+      "category": "privacy",
+      "summary": "The lawsuit alleges that Retina Consultants of America and affiliated retina practices used Meta Pixel, Google Analytics, Google Tag Manager and other tracking technologies on their websites and patient portals to send personal and health information to third parties such as Meta and Google without consent. The Retina Entities deny the allegations and all liability.",
+      "who_qualifies": "People living in the United States who visited a website or patient portal of Retina Consultants of America or an affiliated retina practice while the tracking technologies were allegedly in use (October 24, 2019 to October 31, 2025), as reflected in the practices' interaction data. Portal users and other website visitors are paid from separate subclass funds.",
+      "qualifying_period_text": "Website or patient portal visits between October 24, 2019 and October 31, 2025",
+      "qualifying_start": "2019-10-24",
+      "qualifying_end": "2025-10-31",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "none",
+      "proof_note": "The notice says no documentation is required. (The administrator's online claim portal blocked automated access, so whether it asks for a notice ID is unconfirmed.)",
+      "payout_text": "Pro rata share of the subclass fund ($1,175,160.00 for the Portal Subclass; $3,324,840.00 for the Visitor Subclass); optional one year of credit monitoring",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": 4500000,
+      "claim_deadline": "2027-01-15",
+      "final_hearing": "2027-03-02",
+      "claim_url": "https://www.retinasettlement.com/",
+      "source_url": "https://www.retinasettlement.com/faqs/",
+      "administrator": "Eisner Advisory Group LLC",
+      "court_case": "Goodman v. Retina Consultants of America, Case No. 2026-CH-05572, Circuit Court of Cook County, Illinois, County Department, Chancery Division",
+      "brands": [
+        "Retina Consultants of America",
+        "Illinois Retina Associates"
+      ],
+      "tags": [
+        "website-tracking",
+        "healthcare"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "kisco-senior-living-data-breach-2023",
+      "title": "Kisco Senior Living Data Incident Settlement",
+      "defendant": "Kisco Senior Living, LLC",
+      "category": "data-breach",
+      "summary": "The lawsuit asserts claims over a data incident at Kisco Senior Living in early June 2023; the company began notifying potentially affected people in April 2024. The settlement resolves those claims without a finding of wrongdoing.",
+      "who_qualifies": "Individual U.S. residents to whom Kisco Senior Living sent written notification of the June 2023 data incident.",
+      "qualifying_period_text": "Data incident on or around June 1, 2023 to June 6, 2023",
+      "qualifying_start": "2023-06-01",
+      "qualifying_end": "2023-06-06",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "The online claim form needs the CPT ID and Passcode from the notice sent to class members. A residual cash payment needs no loss documents; out-of-pocket loss claims need supporting documentation.",
+      "payout_text": "Ordinary out-of-pocket losses up to $1,000; extraordinary losses up to $10,000 (including attested time at $30 per hour for up to 5 hours); $250 California Statutory Payment for California residents; and/or a pro rata Residual Cash Payment. Three years of three-bureau credit monitoring.",
+      "payout_min_usd": null,
+      "payout_max_usd": 10000,
+      "fund_usd": 1800000,
+      "claim_deadline": "2027-01-19",
+      "final_hearing": "2027-03-18",
+      "claim_url": "https://www.kiscosettlement.com/",
+      "source_url": "https://www.kiscosettlement.com/Content/Docs/Long%20Form%20Notice.pdf",
+      "administrator": "CPT Group, Inc.",
+      "court_case": "Gois, et al. v. Kisco Senior Living, LLC, Case No. 24-cv-751-BJC-AHG, U.S. District Court for the Southern District of California",
+      "brands": [
+        "Kisco Senior Living"
+      ],
+      "tags": [
+        "data-breach",
+        "healthcare",
+        "housing-rent"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "columbia-university-data-breach-2025",
+      "title": "Columbia University Data Breach Settlement",
+      "defendant": "Trustees of Columbia University in the City of New York",
+      "category": "data-breach",
+      "summary": "The lawsuit arises from a May 2025 cyberattack in which an unauthorized third party allegedly accessed private information held by Columbia University. Columbia denies any wrongdoing or liability.",
+      "who_qualifies": "Individuals residing in the United States whose private information was compromised in the May 2025 Columbia University cyberattack and who were sent notice of it. Columbia estimates about 2,973,631 class members.",
+      "qualifying_period_text": "Cyberattack in May 2025",
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "Closed class: benefits are available only to class members with the unique Notice ID Number from their notice. The alternative cash payment needs no loss documents; documented monetary losses up to $8,500 need supporting documentation.",
+      "payout_text": "Reimbursement for documented monetary losses up to $8,500, or an Alternative Cash Payment (a share of what remains in the $16,125,000 fund), plus two years of three-bureau credit monitoring.",
+      "payout_min_usd": null,
+      "payout_max_usd": 8500,
+      "fund_usd": 16125000,
+      "claim_deadline": "2027-01-21",
+      "final_hearing": "2027-02-23",
+      "claim_url": "https://www.columbiauniversitydatasettlement.com/submit-claim",
+      "source_url": "https://www.columbiauniversitydatasettlement.com/",
+      "administrator": "Angeion Group",
+      "court_case": "In re Columbia University Data Breach Litigation, Case No. 1:25-cv-05541 (PKC), U.S. District Court for the Southern District of New York",
+      "brands": [
+        "Columbia University"
+      ],
+      "tags": [
+        "data-breach",
+        "education"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "marbrisa-hilton-grand-vacations-hotel-fees-2027",
+      "title": "MarBrisa Carlsbad Hotel Fee Settlement",
+      "defendant": "Hilton Grand Vacations Inc., Hilton Resorts Corporation and Grand Pacific Marbrisa Owners Associations, Inc.",
+      "category": "travel",
+      "summary": "The lawsuit alleges that fees, including parking fees, were charged for hotel rooms at MarBrisa Carlsbad that were not included in the advertised room price. The defendants deny all allegations of wrongdoing.",
+      "who_qualifies": "California residents who booked a hotel room at MarBrisa Carlsbad through marbrisacarlsbad.com between June 3, 2021 and June 17, 2025 and were charged fees, such as parking fees, that were not included in the advertised price.",
+      "qualifying_period_text": "Bookings from June 3, 2021 to June 17, 2025",
+      "qualifying_start": "2021-06-03",
+      "qualifying_end": "2025-06-17",
+      "states": [
+        "CA"
+      ],
+      "proof_required": "required",
+      "proof_note": "No receipts, but the online Payment Election needs the Notice ID and PIN from the notice sent to class members.",
+      "payout_text": "Pro rata distribution of the $750,000 settlement after court-approved deductions, to class members who submit a Payment Election.",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": 750000,
+      "claim_deadline": "2027-01-21",
+      "final_hearing": "2027-02-19",
+      "claim_url": "https://marbrisasettlement.com/payment-election",
+      "source_url": "https://marbrisasettlement.com/",
+      "administrator": "Apex Class Action LLC",
+      "court_case": "Hugo Maldonado v. Hilton Grand Vacations Inc., et al., Superior Court of California, County of San Diego",
+      "brands": [
+        "Hilton Grand Vacations",
+        "MarBrisa Carlsbad"
+      ],
+      "tags": [
+        "hotels",
+        "fees-pricing"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "warner-music-group-data-breach-2020",
+      "title": "Warner Music Group Online Store Data Breach Settlement",
+      "defendant": "Warner Music Group Corp.",
+      "category": "data-breach",
+      "summary": "The lawsuit claims a 2020 cyberattack on online stores run by or for Warner Music Group subsidiaries let unauthorized users access shoppers' payment card information. Warner Music Group denies any wrongdoing.",
+      "who_qualifies": "People living in the United States who made a payment card purchase on an e-commerce website operated by or on behalf of a Warner Music Group subsidiary between April 25, 2020 and August 5, 2020. California residents during that period form a subclass with a larger share.",
+      "qualifying_period_text": "Payment card purchases between April 25, 2020 and August 5, 2020",
+      "qualifying_start": "2020-04-25",
+      "qualifying_end": "2020-08-05",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "none",
+      "proof_note": "No receipts or loss documents are needed. The claim form asks for the Settlement Claim/Notice ID printed on the email or postcard notice.",
+      "payout_text": "Weighted pro rata cash payment from a $1,250,000 fund, estimated at $50 per class member and $100 for California Subclass members.",
+      "payout_min_usd": null,
+      "payout_max_usd": 100,
+      "fund_usd": 1250000,
+      "claim_deadline": "2027-01-22",
+      "final_hearing": "2027-01-29",
+      "claim_url": "https://www.wmgdatasettlement.com/",
+      "source_url": "https://www.wmgdatasettlement.com/faqs/",
+      "administrator": "EisnerAmper",
+      "court_case": "In re: Warner Music Group Data Breach, Case No. 1:20-cv-07473-PGG, U.S. District Court for the Southern District of New York",
+      "brands": [
+        "Warner Music Group"
+      ],
+      "tags": [
+        "data-breach",
+        "online-shopping",
+        "credit-card"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "ui-community-homecare-data-breach-2025",
+      "title": "UI Community HomeCare (University of Iowa) Data Incident Settlement",
+      "defendant": "University of Iowa Community Medical Services, LLC d/b/a UI Community HomeCare",
+      "category": "data-breach",
+      "summary": "The lawsuit relates to alleged unauthorized access to files on UI Community HomeCare's systems on or about July 3, 2025, which may have included private information.",
+      "who_qualifies": "U.S. residents whose private information may have been compromised in the July 2025 UI Community HomeCare security incident and who were sent a Notice of Data Security Incident by UI Community HomeCare and/or University of Iowa Health Care.",
+      "qualifying_period_text": "Security incident on or about July 3, 2025",
+      "qualifying_start": "2025-07-03",
+      "qualifying_end": "2025-07-03",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "optional",
+      "proof_note": "A pro rata cash payment can be claimed without loss documents; documented losses up to $2,000 need supporting documentation.",
+      "payout_text": "Documented losses up to $2,000 per person, plus a pro rata cash payment from the $2,000,000 Settlement Fund (amount not yet determined) and credit monitoring services.",
+      "payout_min_usd": null,
+      "payout_max_usd": 2000,
+      "fund_usd": 2000000,
+      "claim_deadline": "2027-01-24",
+      "final_hearing": "2027-01-19",
+      "claim_url": "https://www.homecaredataincident.com/submit-claim",
+      "source_url": "https://angeion-public.s3.amazonaws.com/www.homecaredataincident.com/docs/Long_Form_Notice.pdf",
+      "administrator": "Angeion Group",
+      "court_case": "Thomas Grant v. UI Community HomeCare, Case No. CVCV086807, Iowa District Court for Johnson County",
+      "brands": [
+        "UI Community HomeCare",
+        "University of Iowa Health Care"
+      ],
+      "tags": [
+        "data-breach",
+        "healthcare"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "cornwell-quality-tools-data-breach-2024",
+      "title": "Cornwell Quality Tools Data Incident Settlement",
+      "defendant": "The Cornwell Quality Tools Company",
+      "category": "data-breach",
+      "summary": "The settlement resolves claims brought by people affected by a data incident at Cornwell Quality Tools that occurred in December 2024 and was publicly announced in September 2025.",
+      "who_qualifies": "Individuals in the United States whose private information was potentially impacted by the Cornwell Quality Tools data incident announced in September 2025, including everyone who was sent a notice letter.",
+      "qualifying_period_text": "Data incident in December 2024, announced September 2025",
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "The online claim form needs the LoginID and PIN from the notice sent to class members. The $50 alternative cash payment needs no supporting documents; documented losses and lost time up to $5,000 need documentation or attestation.",
+      "payout_text": "Alternative cash payment of $50; or reimbursement up to $5,000 for documented out-of-pocket losses and lost time ($20 per hour for up to 3 hours). Two years of three-bureau identity monitoring.",
+      "payout_min_usd": 50,
+      "payout_max_usd": 5000,
+      "fund_usd": null,
+      "claim_deadline": "2027-01-25",
+      "final_hearing": "2027-01-28",
+      "claim_url": "https://cqtcybersettlement.com/form/claim/",
+      "source_url": "https://cqtcybersettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Cox, et al. v. The Cornwell Quality Tools Company, Case No. 2026CIV0649, Court of Common Pleas, Medina County, Ohio",
+      "brands": [
+        "Cornwell Quality Tools"
+      ],
+      "tags": [
+        "data-breach"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "disa-global-solutions-data-breach-2024",
+      "title": "DISA Global Solutions Data Incident Settlement",
+      "defendant": "DISA Global Solutions, Inc.",
+      "category": "data-breach",
+      "summary": "The lawsuit alleges that between February 9 and April 22, 2024 an unauthorized third party accessed DISA Global Solutions' network and took files containing individuals' personal information. DISA denies all allegations and any wrongdoing.",
+      "who_qualifies": "Living individuals residing in the United States who were sent notice by DISA Global Solutions that their personal information may have been in files impacted by the 2024 data incident.",
+      "qualifying_period_text": "Data incident between February 9, 2024 and April 22, 2024",
+      "qualifying_start": "2024-02-09",
+      "qualifying_end": "2024-04-22",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "optional",
+      "proof_note": "The pro rata cash payment needs no supporting documentation; documented fraud or identity-theft losses up to $2,500 need third-party documentation.",
+      "payout_text": "Documented losses up to $2,500 per person (from a $2,000,000 cap) and an equal pro rata share of $2,500,000 for valid pro rata cash claims. One year of credit monitoring is automatic. The defendant's total payment is capped at $5,000,000.",
+      "payout_min_usd": null,
+      "payout_max_usd": 2500,
+      "fund_usd": 5000000,
+      "claim_deadline": "2027-01-25",
+      "final_hearing": "2027-03-02",
+      "claim_url": "https://www.disasettlement.com/",
+      "source_url": "https://www.disasettlement.com/faq",
+      "administrator": "Kroll Settlement Administration LLC",
+      "court_case": "Jeffrey Bachman v. DISA Global Solutions, Inc., Cause No. 2026-54282, District Court of the 189th Judicial District of Harris County, Texas",
+      "brands": [
+        "DISA Global Solutions"
+      ],
+      "tags": [
+        "data-breach",
+        "employment"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "dental-intelligence-localmed-privacy-2026",
+      "title": "Dental Intelligence LocalMed Portal Privacy Settlement",
+      "defendant": "Dental Intelligence, Inc.",
+      "category": "privacy",
+      "summary": "The lawsuit alleges that the LocalMed online appointment portal collected information people entered when booking appointments and transmitted it to Google without their consent. Dental Intelligence denies all allegations and any wrongdoing.",
+      "who_qualifies": "People in the United States who used the LocalMed Portal to schedule, modify or re-schedule an appointment between March 2022 and June 2025 and shared information that was allegedly disclosed or transmitted to a third party.",
+      "qualifying_period_text": "Appointments scheduled, modified or re-scheduled through the LocalMed Portal between March 2022 and June 2025",
+      "qualifying_start": "2022-03-01",
+      "qualifying_end": "2025-06-30",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "No documents are mentioned, but the online claim form opens only with the LoginID and PIN printed on the notice (the administrator will re-send them on request).",
+      "payout_text": "Pro rata cash payment (no amount stated)",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": null,
+      "claim_deadline": "2027-01-25",
+      "final_hearing": "2027-03-25",
+      "claim_url": "https://disettlement.com/form/claim/",
+      "source_url": "https://disettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Grivetti et al. v. Dental Intelligence, Inc., Case No. 1:25-cv-02464, United States District Court for the Northern District of Illinois",
+      "brands": [
+        "Dental Intelligence",
+        "LocalMed"
+      ],
+      "tags": [
+        "website-tracking",
+        "healthcare",
+        "apps-software"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "mosquito-squad-fairfield-westchester-tcpa-2026",
+      "title": "Mosquito Squad Prerecorded Voice Message (TCPA) Settlement",
+      "defendant": "Mosquito Squad of Fairfield and Westchester County (Mosquito Squad Franchising, LLC et al.)",
+      "category": "privacy",
+      "summary": "The lawsuit alleges that Mosquito Squad of Fairfield and Westchester County violated the Telephone Consumer Protection Act by placing unsolicited prerecorded voice messages to advertise its services. Mosquito Squad denies the allegations and any wrongdoing.",
+      "who_qualifies": "People in the United States who received a prerecorded voice message on a cell phone or residential landline from Mosquito Squad of Fairfield and Westchester County, placed via the Mobile Sphere calling platform and marketing its services, between April 1, 2019 and November 5, 2026.",
+      "qualifying_period_text": "Prerecorded voice messages received from April 1, 2019 to November 5, 2026",
+      "qualifying_start": "2019-04-01",
+      "qualifying_end": "2026-11-05",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "none",
+      "proof_note": "The claim form requires an affirmation; no documents are mentioned. Note: one line of the site's dates table says online claims are due 'January 17, 2027', while the FAQ and every other reference on the site give January 27, 2027.",
+      "payout_text": "Pro rata cash or voucher payment; Class Counsel estimates at least $300, and no class member will receive more than $3,000",
+      "payout_min_usd": null,
+      "payout_max_usd": 3000,
+      "fund_usd": 765000,
+      "claim_deadline": "2027-01-27",
+      "final_hearing": "2027-02-26",
+      "claim_url": "https://mosquitosquadtcpasettlement.com/",
+      "source_url": "https://mosquitosquadtcpasettlement.com/faq",
+      "administrator": "Kroll Settlement Administration LLC",
+      "court_case": "Lenorowitz v. Mosquito Squad Franchising, LLC et al., Case No. 3:20-cv-01922-OAW, United States District Court for the District of Connecticut",
+      "brands": [
+        "Mosquito Squad"
+      ],
+      "tags": [
+        "telemarketing-calls",
+        "household"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "allstate-arizona-depreciation-2027",
+      "title": "Allstate Arizona Property Claim Depreciation Settlement",
+      "defendant": "Allstate Vehicle and Property Insurance Company and affiliated Allstate, Esurance, Encompass and North Light insurers",
+      "category": "insurance",
+      "summary": "The case is about whether Allstate properly deducted nonmaterial (labor) depreciation when paying actual-cash-value property insurance claims in Arizona.",
+      "who_qualifies": "Allstate-group property insurance policyholders who made a structural damage claim for property in Arizona, were paid based on an Xactimate estimate with an actual-cash-value payment from which nonmaterial depreciation was withheld, with the first payment dated April 25, 2017 through October 1, 2026.",
+      "qualifying_period_text": "Initial claim payment between April 25, 2017 and October 1, 2026",
+      "qualifying_start": "2017-04-25",
+      "qualifying_end": "2026-10-01",
+      "states": [
+        "AZ"
+      ],
+      "proof_required": "none",
+      "proof_note": "A signed claim form is used to determine eligibility and amount from Allstate's claim records.",
+      "payout_text": "50% of the net nonmaterial depreciation withheld and not later paid, plus 10% simple annual interest; or a one-time payment ranging from $10 to $360 for those who already recovered all depreciation.",
+      "payout_min_usd": 10,
+      "payout_max_usd": null,
+      "fund_usd": null,
+      "claim_deadline": "2027-01-29",
+      "final_hearing": "2026-12-15",
+      "claim_url": "https://www.hernandezdepreciationsettlement.com/submit-claim",
+      "source_url": "https://www.hernandezdepreciationsettlement.com/faqs",
+      "administrator": "Angeion Group",
+      "court_case": "Hernandez v. Allstate Vehicle and Property Insurance Company, Case No. CV-2026 00048, Superior Court of the State of Arizona, County of Mohave",
+      "brands": [
+        "Allstate",
+        "Esurance",
+        "Encompass"
+      ],
+      "tags": [
+        "insurance"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "genesys-domestic-violence-hotline-privacy-ca-2026",
+      "title": "Genesys / Domestic Violence Hotline Privacy Settlement (California)",
+      "defendant": "Genesys Cloud Services, Inc.",
+      "category": "privacy",
+      "summary": "The complaint alleges that Genesys' software may have captured or logged aspects of communications with the National Domestic Violence Hotline without appropriate consent. Genesys denies all allegations; the Hotline is not a party and is not accused of wrongdoing.",
+      "who_qualifies": "People who, while living in and present in California, communicated with the National Domestic Violence Hotline through any channel from April 11, 2023 to the date of final judgment.",
+      "qualifying_period_text": "Communications from April 11, 2023 to the date of final judgment (the site's home page gives the range as April 11, 2023 to January 29, 2027)",
+      "qualifying_start": "2023-04-11",
+      "qualifying_end": null,
+      "states": [
+        "CA"
+      ],
+      "proof_required": "none",
+      "proof_note": "No documents; the claim form requires a personal attestation under penalty of perjury that you meet the eligibility requirements.",
+      "payout_text": "Pro rata share of the net fund; payments are estimated to be $390 per Settlement Class Member and will not exceed $1,250",
+      "payout_min_usd": null,
+      "payout_max_usd": 1250,
+      "fund_usd": 2500000,
+      "claim_deadline": "2027-01-29",
+      "final_hearing": "2027-03-04",
+      "claim_url": "https://www.abprivacysettlement.com/",
+      "source_url": "https://www.abprivacysettlement.com/faqs/",
+      "administrator": "Eisner Advisory Group LLC",
+      "court_case": "A.B., et al. v. Genesys Cloud Services, Inc., Case No. 3:25-cv-03276-EMC, United States District Court for the Northern District of California",
+      "brands": [
+        "Genesys",
+        "National Domestic Violence Hotline"
+      ],
+      "tags": [
+        "apps-software"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "realpage-rental-software-antitrust-2027",
+      "title": "RealPage Rental Pricing Software Antitrust Settlement",
+      "defendant": "RealPage-using landlords and property managers (Greystar, Equity Residential, Camden, Lincoln Property Co., Mid-America Apartment Communities and others)",
+      "category": "antitrust",
+      "summary": "Renters allege that large apartment owners and managers used RealPage's revenue-management software to coordinate and inflate rents across the United States. The settling defendants deny wrongdoing and agreed to pay into a settlement fund and change certain practices.",
+      "who_qualifies": "People and entities in the US and its territories who paid rent directly to an owner or manager on a multifamily lease at a property that licensed RealPage's revenue-management software (LRO, YieldStar or AI Revenue Management) at any time from October 18, 2018 through November 21, 2025. Payment is only available if the unit was at a property on the settlement's Property List.",
+      "qualifying_period_text": "Rent paid between October 18, 2018 and November 21, 2025",
+      "qualifying_start": "2018-10-18",
+      "qualifying_end": "2025-11-21",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "The claim form asks for documentation showing you paid rent for at least one month at each listed property (lease, rent ledger, bank statement, renewal letter, etc.).",
+      "payout_text": "Pro rata share of the net settlement fund based on rent paid during the class period, adjusted for estimated overcharges; individual amounts not yet known.",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": 359925000,
+      "claim_deadline": "2027-01-29",
+      "final_hearing": "2026-10-15",
+      "claim_url": "https://www.realpagerentalsettlement.com/submit-claim",
+      "source_url": "https://www.realpagerentalsettlement.com/",
+      "administrator": "Angeion Group",
+      "court_case": "In re RealPage, Inc., Rental Software Antitrust Litigation (No. II), Case No. 3:23-md-03071, U.S. District Court for the Middle District of Tennessee, Nashville Division",
+      "brands": [
+        "RealPage",
+        "Greystar",
+        "Equity Residential",
+        "Camden",
+        "Lincoln Property Company"
+      ],
+      "tags": [
+        "housing-rent",
+        "fees-pricing"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "release-card-rapid-axiom-fees-2027",
+      "title": "Jail Release Prepaid Card Fee Settlement",
+      "defendant": "Rapid Investments, LLC (Rapid Financial Solutions / Release Pay) and Axiom Bank, N.A.",
+      "category": "banking-finance",
+      "summary": "The lawsuit alleges that people released from jails and other facilities had their own money returned on unsolicited prepaid debit cards that charged service and inactivity fees, in violation of the Electronic Fund Transfer Act and Washington law. The defendants deny wrongdoing; the court granted final approval on October 19, 2026.",
+      "who_qualifies": "Anyone in the United States who was taken into custody at a jail, correctional facility, detention center or other law enforcement facility, was owed money back on release, and was issued a prepaid debit card by Rapid Financial Solutions and/or Axiom Bank between January 16, 2024 and June 30, 2026.",
+      "qualifying_period_text": "Release card issued between January 16, 2024 and June 30, 2026",
+      "qualifying_start": "2024-01-16",
+      "qualifying_end": "2026-06-30",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "none",
+      "proof_note": "The claim form asks for identity details and the facility where the card was received; the Claim Number from the notice is optional. The downloadable paper form still prints the original October 12, 2026 date, but the site states the Court extended the claims deadline to January 31, 2027.",
+      "payout_text": "Minimum of $15.00 plus three times the fees incurred on the release card(s); paid pro rata if funds are insufficient.",
+      "payout_min_usd": 15,
+      "payout_max_usd": null,
+      "fund_usd": 4200000,
+      "claim_deadline": "2027-01-31",
+      "final_hearing": "2026-10-19",
+      "claim_url": "https://hallreleasecardsettlement.com/",
+      "source_url": "https://hallreleasecardsettlement.com/",
+      "administrator": "Kroll Settlement Administration LLC",
+      "court_case": "Hall v. Rapid Investments, LLC and Axiom Bank, N.A., Case No. 3:25-cv-05039-BHS, U.S. District Court for the Western District of Washington at Tacoma",
+      "brands": [
+        "Rapid Financial Solutions",
+        "Release Pay",
+        "Axiom Bank"
+      ],
+      "tags": [
+        "banking",
+        "fees-pricing"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "spokeo-teaser-profile-2026",
+      "title": "Spokeo Teaser Profile Settlement",
+      "defendant": "Spokeo, Inc.",
+      "category": "privacy",
+      "summary": "The lawsuit alleges that Spokeo displayed people's names and addresses in \"teaser profiles\" on its website to prompt users to buy Spokeo subscriptions, in violation of state right of publicity laws. Spokeo denies the allegations and has not been found liable.",
+      "who_qualifies": "Residents of Alabama, California, Illinois, Indiana, Louisiana, Nevada, Ohio, South Dakota or Washington whose Spokeo.com teaser profile, showing their name and home address, was viewed by a user immediately before that user bought a Spokeo.com subscription during a state-specific period ending July 10, 2026.",
+      "qualifying_period_text": "Teaser profile viewed between a state-specific start date (the earliest is November 19, 2017, for Ohio) and July 10, 2026",
+      "qualifying_start": "2017-11-19",
+      "qualifying_end": "2026-07-10",
+      "states": [
+        "AL",
+        "CA",
+        "IL",
+        "IN",
+        "LA",
+        "NV",
+        "OH",
+        "SD",
+        "WA"
+      ],
+      "proof_required": "required",
+      "proof_note": "No documents are listed, but the online claim uses the LoginID and PIN printed on the notice and the claim form asks for information to verify class membership.",
+      "payout_text": "Equal share of a state-specific fund; expected total payments range from $8.00-$12.00 (Indiana, Louisiana) to $499.00-$748.00 (Ohio), paid in approximately three installments over three years",
+      "payout_min_usd": null,
+      "payout_max_usd": 748,
+      "fund_usd": 10000000,
+      "claim_deadline": "2027-02-01",
+      "final_hearing": "2027-03-31",
+      "claim_url": "https://www.namesearchclassaction.com/form/claim/",
+      "source_url": "https://www.namesearchclassaction.com/",
+      "administrator": "Simpluris",
+      "court_case": "Kellman, et al. v. Spokeo, Inc., No. 3:21-cv-08976, United States District Court for the Northern District of California",
+      "brands": [
+        "Spokeo"
+      ],
+      "tags": [
+        "apps-software"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "vna-of-texas-data-breach-2025",
+      "title": "Visiting Nurse Association of Texas Data Incident Settlement",
+      "defendant": "VNA of Texas d/b/a The Visiting Nurse Association of Texas",
+      "category": "data-breach",
+      "summary": "The proposed settlement resolves legal claims arising from a data incident that VNA of Texas experienced on or around July 17, 2025, in which personal information was allegedly impacted.",
+      "who_qualifies": "Individuals residing in the United States whose personal information was impacted in the July 2025 VNA of Texas data incident, including those who received notice of the breach (about 26,000 people).",
+      "qualifying_period_text": "Data incident on or around July 17, 2025",
+      "qualifying_start": "2025-07-17",
+      "qualifying_end": "2025-07-17",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "optional",
+      "proof_note": "The $50 alternative cash payment needs no supporting documentation (subject to a $165,000 aggregate cap); out-of-pocket losses up to $4,000 need third-party documentation.",
+      "payout_text": "Out-of-pocket losses up to $4,000 per person, or alternatively a $50 cash payment (reduced pro rata if those claims exceed $165,000). Two years of three-bureau credit monitoring.",
+      "payout_min_usd": null,
+      "payout_max_usd": 4000,
+      "fund_usd": null,
+      "claim_deadline": "2027-02-01",
+      "final_hearing": "2027-03-08",
+      "claim_url": "https://www.vnaoftexasdatasettlement.com/submit-claim",
+      "source_url": "https://angeion-public.s3.amazonaws.com/www.vnaoftexasdatasettlement.com/docs/VNA%20-%20Long%20Form%20Notice%20_FINAL.pdf",
+      "administrator": "Angeion Group",
+      "court_case": "Philip Durkin v. VNA of Texas, Case No. DC-26-03001, District Court of Dallas County, Texas",
+      "brands": [
+        "Visiting Nurse Association of Texas",
+        "VNA of Texas"
+      ],
+      "tags": [
+        "data-breach",
+        "healthcare"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "yuma-regional-medical-center-data-breach-2022",
+      "title": "Yuma Regional Medical Center Data Incident Settlement",
+      "defendant": "Yuma Regional Medical Center",
+      "category": "data-breach",
+      "summary": "The lawsuit is about an April 2022 cybersecurity incident at Yuma Regional Medical Center that may have affected people's private information. The medical center denies it did anything wrong.",
+      "who_qualifies": "Living individuals who were sent notice of the April 2022 Yuma Regional Medical Center data incident.",
+      "qualifying_period_text": "Cybersecurity incident in April 2022",
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "optional",
+      "proof_note": "A pro rata cash payment can be claimed without loss documents; documented out-of-pocket losses up to $4,000 need supporting documentation. The paper claim form asks for a Claim ID 'if known'.",
+      "payout_text": "Documented out-of-pocket losses up to $4,000, plus a one-time pro rata cash payment from the $1,985,000 fund. All class members automatically receive one year of medical data monitoring.",
+      "payout_min_usd": null,
+      "payout_max_usd": 4000,
+      "fund_usd": 1985000,
+      "claim_deadline": "2027-02-01",
+      "final_hearing": "2027-03-01",
+      "claim_url": "https://www.yumasettlement.com/",
+      "source_url": "https://www.yumasettlement.com/faqs/",
+      "administrator": "Eisner Advisory Group LLC (EisnerAmper)",
+      "court_case": "Dillon Clarke, et al. v. Yuma Regional Medical Center, Case No. 2:22-cv-01061, U.S. District Court for the District of Arizona",
+      "brands": [
+        "Yuma Regional Medical Center"
+      ],
+      "tags": [
+        "data-breach",
+        "healthcare"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "methodist-home-care-data-breach-2024",
+      "title": "Methodist Home Care Data Incident Settlement",
+      "defendant": "Methodist Home for the Aging (sued as Methodist Home Care, Inc., d/b/a Methodist Homes of Alabama and Northwest Florida)",
+      "category": "data-breach",
+      "summary": "The case arises from data security incidents discovered in October 2024 and May 2025 in which unauthorized third parties potentially gained access to Methodist Home's computer system. The defendant denies any wrongdoing.",
+      "who_qualifies": "People whose private information was potentially involved in the Methodist Home Care data security incident; the defendant previously mailed notice of the incident to class members.",
+      "qualifying_period_text": "Data security incidents discovered in October 2024 and May 2025",
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "Filing a claim needs the unique ID and Passcode provided in the notice. The flat alternative cash payment needs no documentation; ordinary losses (up to $3,500) and extraordinary losses (up to $5,000) need supporting documentation.",
+      "payout_text": "Ordinary losses up to $3,500 (including lost time at $25 per hour for up to 3 hours); extraordinary losses up to $5,000; or an alternative flat cash payment of up to $52.50 (may be reduced pro rata). Credit monitoring services.",
+      "payout_min_usd": null,
+      "payout_max_usd": 5000,
+      "fund_usd": null,
+      "claim_deadline": "2027-02-02",
+      "final_hearing": "2027-02-17",
+      "claim_url": "https://www.methodistdatasettlement.com/",
+      "source_url": "https://www.methodistdatasettlement.com/Content/Docs/Long%20Form%20Notice.pdf",
+      "administrator": "CPT Group, Inc.",
+      "court_case": "In Re Methodist Home Care, Inc. Data Incident Litigation, Case No. 01-CV-2025-904388.00, Circuit Court of Jefferson County, Alabama, Birmingham Division",
+      "brands": [
+        "Methodist Home Care",
+        "Methodist Homes of Alabama and Northwest Florida"
+      ],
+      "tags": [
+        "data-breach",
+        "healthcare"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "quatrro-business-support-data-breach-2025",
+      "title": "Quatrro Business Support Services Data Incident Settlement",
+      "defendant": "Quatrro Business Support Services, Inc.",
+      "category": "data-breach",
+      "summary": "The case is about a November 2025 cyberattack on Quatrro's computer systems in which files containing personal information such as full names, health insurance policy numbers and Social Security numbers were allegedly accessed. Quatrro denies it did anything wrong.",
+      "who_qualifies": "Living individuals residing in the United States whose personal information may have been impacted by the November 2025 Quatrro data incident; people who got a postcard notice are in Quatrro's records as class members.",
+      "qualifying_period_text": "Data incident in November 2025",
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "The online claim form needs the LoginID and PIN from the notice sent to class members. The alternative cash payment needs no proof or explanation; documented losses up to $3,000 need proof.",
+      "payout_text": "Documented losses up to $3,000, or instead an alternative cash payment (an equal share of what remains in the $2,080,000 Settlement Fund). Two years of CyEx Financial Shield Complete credit monitoring.",
+      "payout_min_usd": null,
+      "payout_max_usd": 3000,
+      "fund_usd": 2080000,
+      "claim_deadline": "2027-02-03",
+      "final_hearing": "2027-02-05",
+      "claim_url": "https://quatrrodatasettlement.com/form/claim/",
+      "source_url": "https://quatrrodatasettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Jimmy Kashanian v. Quatrro Business Support Services, Inc., Case No. 1:26-cv-01800-TWT, U.S. District Court for the Northern District of Georgia",
+      "brands": [
+        "Quatrro Business Support Services"
+      ],
+      "tags": [
+        "data-breach"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "winix-true-hepa-air-purifier-2027",
+      "title": "Winix \"True HEPA\" Air Purifier Settlement",
+      "defendant": "Winix America, Inc.",
+      "category": "consumer-products",
+      "summary": "The lawsuit alleges Winix made false or misleading \"True HEPA\" and \"HEPA\" claims about certain air purifiers and replacement filters. Winix denies all allegations and any wrongdoing.",
+      "who_qualifies": "People who bought a Winix-branded air purifier or replacement filter marketed as \"True HEPA\" or \"HEPA\" in the United States during the class period (for example models 5300, 5500-2, C535, C545, AM90 and filters A, C, H, S). Purchases made directly from Winix's own website or app are excluded.",
+      "qualifying_period_text": "Purchases between September 19, 2020 and October 7, 2026",
+      "qualifying_start": "2020-09-19",
+      "qualifying_end": "2026-10-07",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "The online claim needs the LoginID and PIN from the emailed notice; people who did not get a notice must provide proof of purchase. One claim per person.",
+      "payout_text": "Digital payment of up to $12.00; total awards are capped at $11,000,000 and are reduced proportionally if valid claims exceed that amount.",
+      "payout_min_usd": null,
+      "payout_max_usd": 12,
+      "fund_usd": 11000000,
+      "claim_deadline": "2027-02-04",
+      "final_hearing": "2027-03-15",
+      "claim_url": "https://hepaairfiltersettlement.com/form/claim/",
+      "source_url": "https://hepaairfiltersettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Larrabee, et al. v. Winix America, Inc., Index No. 528114/2026, Supreme Court of the State of New York, County of Kings",
+      "brands": [
+        "Winix"
+      ],
+      "tags": [
+        "appliances",
+        "household"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "bigelow-tea-made-in-usa-california-2027",
+      "title": "Bigelow Tea \"Manufactured in the USA\" Settlement (California)",
+      "defendant": "R.C. Bigelow, Inc.",
+      "category": "food-grocery",
+      "summary": "The lawsuit claims Bigelow falsely advertised certain boxed teas as \"Manufactured in the USA\". A jury found for the class in April 2025; Bigelow denies the allegations and appealed, and the parties have now agreed to settle.",
+      "who_qualifies": "People who bought covered 18/20-count boxes of Bigelow tea (Earl Grey, Green Tea, Constant Comment, Green Lemon, Vanilla Chai, English Tea Time, Spiced Chai, French Vanilla or Vanilla Caramel) labelled \"Manufactured in the USA 100% American Family Owned\" at a retail store in California during the class period.",
+      "qualifying_period_text": "Purchases at a California retail store from October 17, 2017 to July 31, 2023",
+      "qualifying_start": "2017-10-17",
+      "qualifying_end": "2023-07-31",
+      "states": [
+        "CA"
+      ],
+      "proof_required": "optional",
+      "proof_note": "Up to $10 without proof of purchase; up to $20 with a receipt or similar proof. One payment per household. Amounts can be adjusted pro rata.",
+      "payout_text": "Up to $10 without proof of purchase or up to $20 with proof, depending on the number of boxes bought; may be reduced pro rata, or increased pro rata up to a maximum of $20 (no proof) or $40 (with proof).",
+      "payout_min_usd": null,
+      "payout_max_usd": 40,
+      "fund_usd": 2548187,
+      "claim_deadline": "2027-02-08",
+      "final_hearing": "2027-05-17",
+      "claim_url": "https://www.teaclassaction.com/claim",
+      "source_url": "https://www.teaclassaction.com/",
+      "administrator": "JND Legal Administration",
+      "court_case": "Banks, et al. v. R.C. Bigelow, Inc., et al., Case No. 2:20-cv-06208-SVW (RAOx), United States District Court for the Central District of California",
+      "brands": [
+        "Bigelow",
+        "Constant Comment"
+      ],
+      "tags": [
+        "grocery-food",
+        "beverages"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "sportsedtv-video-privacy-2026",
+      "title": "SportsEdTV Video Privacy Settlement",
+      "defendant": "SportsEdTV, Inc.",
+      "category": "privacy",
+      "summary": "The lawsuit claims that SportsEdTV disclosed subscribers' personally identifiable information, including the videos they watched, to third parties without consent in violation of the Video Privacy Protection Act and California law. SportsEdTV denies that it violated any law.",
+      "who_qualifies": "The 1,264 SportsEdTV subscribers living in the United States whom the company identified from its records as having watched videos on its website between May 9, 2023 and May 16, 2025.",
+      "qualifying_period_text": "Watched videos on the SportsEdTV website between May 9, 2023 and May 16, 2025",
+      "qualifying_start": "2023-05-09",
+      "qualifying_end": "2025-05-16",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "No documents are mentioned, but the class is limited to subscribers identified in SportsEdTV's records and the online claim form opens only with the LoginID and PIN printed on the notice (the administrator will re-send them on request).",
+      "payout_text": "Proportionate share of the $500,000.00 Settlement Fund after fees and costs; California residents receive twice the pro rata share",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": 500000,
+      "claim_deadline": "2027-02-08",
+      "final_hearing": "2027-02-08",
+      "claim_url": "https://sportsedtvsettlement.com/form/claim/",
+      "source_url": "https://sportsedtvsettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Balestrieri v. SportsEdTV, Inc., Case No. 3:25-cv-04046-SK, United States District Court for the Northern District of California",
+      "brands": [
+        "SportsEdTV"
+      ],
+      "tags": [
+        "website-tracking",
+        "streaming"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "fried-frank-data-breach-2025",
+      "title": "Fried Frank Law Firm Data Incident Settlement",
+      "defendant": "Fried, Frank, Harris, Shriver & Jacobson LLP",
+      "category": "data-breach",
+      "summary": "The case is about an October 2025 cyberattack on the law firm's computer systems in which files containing personal information such as names, Social Security numbers and ID or passport details were potentially accessed. The firm denies it did anything wrong.",
+      "who_qualifies": "Living individuals residing in the United States whose private information may have been impacted in the October 2025 Fried Frank data incident, as identified in the firm's records.",
+      "qualifying_period_text": "Data incident in October 2025",
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "The online claim form needs the LoginID and PIN from the notice sent to class members (the administrator can resend them). The pro rata cash payment needs no proof or explanation; documented fraud or identity-theft losses up to $2,500 need supporting documentation.",
+      "payout_text": "Documented losses up to $2,500 (total capped at $950,000), or alternatively a pro rata cash payment (total capped at $550,000). Credit monitoring enrollment code provided.",
+      "payout_min_usd": null,
+      "payout_max_usd": 2500,
+      "fund_usd": null,
+      "claim_deadline": "2027-02-10",
+      "final_hearing": "2027-02-25",
+      "claim_url": "https://www.ffhsjsettlement.com/form/claim/",
+      "source_url": "https://www.ffhsjsettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Alexis Franzwa, et al. v. Fried, Frank, Harris, Shriver & Jacobson LLP, Case No. CACE-26-013603, Circuit Court for Broward County, Florida",
+      "brands": [
+        "Fried Frank"
+      ],
+      "tags": [
+        "data-breach"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "north-memorial-mychart-pixel-2026",
+      "title": "North Memorial Health MyChart Tracking Pixel Settlement",
+      "defendant": "North Memorial Healthcare d/b/a North Memorial Health",
+      "category": "privacy",
+      "summary": "The lawsuit concerns North Memorial's alleged use of third-party tracking technologies (\"tracking pixels\") on its web pages, which the plaintiffs claim violated certain laws. North Memorial denies that it did anything wrong.",
+      "who_qualifies": "Anyone who has or had a North Memorial MyChart account and logged in at least once between January 1, 2017 and April 22, 2026. North Memorial is a Minnesota health system; the class definition itself has no state limit.",
+      "qualifying_period_text": "Logged in to a North Memorial MyChart account between January 1, 2017 and April 22, 2026",
+      "qualifying_start": "2017-01-01",
+      "qualifying_end": "2026-04-22",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "No proof or explanation is needed for either benefit, but the online claim form opens only with the LoginID and PIN printed on the notice (the administrator will re-send them on request).",
+      "payout_text": "One-time $21.00 cash payment and/or one year of CyEx Privacy Shield Pro",
+      "payout_min_usd": 21,
+      "payout_max_usd": 21,
+      "fund_usd": null,
+      "claim_deadline": "2027-02-10",
+      "final_hearing": "2027-03-11",
+      "claim_url": "https://northmemorialsettlement.com/form/claim/",
+      "source_url": "https://northmemorialsettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Kaliher, et al. v. North Memorial Healthcare, d/b/a North Memorial Health, Case No. 27-CV-26-11831, District Court for Hennepin County, Minnesota",
+      "brands": [
+        "North Memorial Health",
+        "MyChart"
+      ],
+      "tags": [
+        "website-tracking",
+        "healthcare"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "coffee-bean-tea-leaf-data-breach-2024",
+      "title": "The Coffee Bean & Tea Leaf Data Breach Settlement",
+      "defendant": "International Coffee & Tea, LLC d/b/a The Coffee Bean & Tea Leaf",
+      "category": "data-breach",
+      "summary": "The case concerns alleged unauthorized access to The Coffee Bean & Tea Leaf's computer systems between April and August 2024 that may have exposed personal information such as names, Social Security numbers and financial account details. The company denies wrongdoing.",
+      "who_qualifies": "The roughly 53,901 people living in the United States whose private information was potentially impacted by the 2024 data security incident and who were identified in the company's records.",
+      "qualifying_period_text": "Data security incident between April 2024 and August 2024",
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "The online claim form needs the LoginID and PIN printed on the notice sent to class members (the administrator can resend them). No loss documents are needed for the alternative cash payment; documented losses up to $5,000 need proof such as receipts.",
+      "payout_text": "Documented losses up to $5,000; or an alternative cash payment expected to be $25; California residents may also claim an extra cash payment estimated at $75. One year of CyEx Financial Shield Complete monitoring.",
+      "payout_min_usd": null,
+      "payout_max_usd": 5000,
+      "fund_usd": 900000,
+      "claim_deadline": "2027-02-10",
+      "final_hearing": "2027-04-15",
+      "claim_url": "https://internationalcoffeesettlement.com/form/claim/",
+      "source_url": "https://internationalcoffeesettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Aguilar v. International Coffee & Tea, LLC, Case No. 25STCV00002, Superior Court for Los Angeles County, California",
+      "brands": [
+        "The Coffee Bean & Tea Leaf"
+      ],
+      "tags": [
+        "data-breach",
+        "beverages"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "baltimore-medical-system-data-breach-2025",
+      "title": "Baltimore Medical System Data Incident Settlement",
+      "defendant": "Baltimore Medical System, Inc.",
+      "category": "data-breach",
+      "summary": "The lawsuit concerns a cyberattack on Baltimore Medical System's computer network on or about September 16, 2025 that allegedly led to unauthorized access to personal and health information of current and former patients and employees. The defendant denies all allegations.",
+      "who_qualifies": "Living individuals residing in the United States who were notified that their private information may have been impacted in the September 2025 Baltimore Medical System data incident.",
+      "qualifying_period_text": "Data incident on or about September 16, 2025",
+      "qualifying_start": "2025-09-16",
+      "qualifying_end": "2025-09-16",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "The only cash benefit is reimbursement of documented losses from fraud or identity theft (up to $2,000), which needs third-party documentation. One year of medical data monitoring is provided to all class members.",
+      "payout_text": "Cash Payment of up to $2,000 per class member for documented losses (total up to $1,000,000), plus one year of Medical Data Monitoring for all class members.",
+      "payout_min_usd": null,
+      "payout_max_usd": 2000,
+      "fund_usd": null,
+      "claim_deadline": "2027-02-11",
+      "final_hearing": "2027-02-26",
+      "claim_url": "https://bmsdataincidentsettlement.com/",
+      "source_url": "https://bmsdataincidentsettlement.com/",
+      "administrator": "Kroll Settlement Administration LLC",
+      "court_case": "In re Baltimore Medical System, Inc. Data Breach Litigation, Case No. C-03-CV-25-004557, Circuit Court of Baltimore County, Maryland",
+      "brands": [
+        "Baltimore Medical System"
+      ],
+      "tags": [
+        "data-breach",
+        "healthcare"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "essex-property-trust-security-deposit-2027",
+      "title": "Essex Property Trust California Security Deposit Settlement",
+      "defendant": "Essex Property Trust, Inc.",
+      "category": "housing",
+      "summary": "The lawsuit claims Essex kept parts of former California tenants' security deposits through unsubstantiated cleaning, repair and replacement charges and failed to provide the itemized statements California law requires. Essex disputes the claims and denies wrongdoing.",
+      "who_qualifies": "Former residents of a California property owned, operated or managed by Essex whose lease ended between September 27, 2018 and November 13, 2026 and who had more than $125 of their deposit kept for cleaning, repairs and/or replacements, or had deposit deductions for utilities, late fees or anything other than unpaid rent, cleaning, repairs or replacements.",
+      "qualifying_period_text": "Lease ended between September 27, 2018 and November 13, 2026",
+      "qualifying_start": "2018-09-27",
+      "qualifying_end": "2026-11-13",
+      "states": [
+        "CA"
+      ],
+      "proof_required": "required",
+      "proof_note": "No receipts, but the online claim login needs the CPT ID and Passcode from the mailed notice (the administrator can provide them by email). Any Turnover Debt Forgiveness is applied automatically without a claim.",
+      "payout_text": "Share of the net amount of a non-reversionary $19,250,000 fund, in proportion to the charges taken from the household's deposit; exact amount cannot be calculated yet.",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": 19250000,
+      "claim_deadline": "2027-02-12",
+      "final_hearing": "2027-05-28",
+      "claim_url": "https://www.essexsettlement.com/Login",
+      "source_url": "https://www.essexsettlement.com/",
+      "administrator": "CPT Group, Inc.",
+      "court_case": "Norman v. Essex Property Trust, Inc., Case No. 37-2022-00038519-CU-NP-CTL, Superior Court of the State of California, County of San Diego",
+      "brands": [
+        "Essex Property Trust",
+        "Essex Apartment Homes"
+      ],
+      "tags": [
+        "housing-rent",
+        "fees-pricing"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "food-for-the-poor-data-breach-2024",
+      "title": "Food for the Poor Data Incident Settlement",
+      "defendant": "Food for the Poor, Inc.",
+      "category": "data-breach",
+      "summary": "The lawsuit arose after an unauthorized third party allegedly gained access to part of Food for the Poor's network between September 2 and September 6, 2024, potentially exposing private information. Food for the Poor denies it did anything wrong.",
+      "who_qualifies": "Living individuals residing in the United States whose private information was identified as potentially compromised in the September 2024 Food for the Poor data incident (52,286 people).",
+      "qualifying_period_text": "Data incident between September 2, 2024 and September 6, 2024",
+      "qualifying_start": "2024-09-02",
+      "qualifying_end": "2024-09-06",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "optional",
+      "proof_note": "The $75 Alternate Cash Payment needs no supporting documentation; documented losses up to $2,500 need proof. Cash payments are reduced pro rata if valid claims exceed $450,000.",
+      "payout_text": "Cash Payment for Documented Losses of up to $2,500, or an Alternate Cash Payment of $75 (subject to pro rata reduction if total valid claims exceed $450,000). Credit monitoring services.",
+      "payout_min_usd": null,
+      "payout_max_usd": 2500,
+      "fund_usd": null,
+      "claim_deadline": "2027-02-17",
+      "final_hearing": "2027-03-04",
+      "claim_url": "https://www.fftpdatasettlement.com/submit-claim",
+      "source_url": "https://angeion-public.s3.amazonaws.com/www.fftpdatasettlement.com/docs/Food%20for%20the%20Poor_Long%20Form%20Notice_Final.pdf",
+      "administrator": "Angeion Group",
+      "court_case": "Lisa Capps, et al. v. Food for the Poor, Inc., Case CACE-26-013669, Circuit Court of the Seventeenth Judicial Circuit of Broward County, Florida",
+      "brands": [
+        "Food for the Poor"
+      ],
+      "tags": [
+        "data-breach"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "esurance-new-york-total-loss-sales-tax-2027",
+      "title": "Esurance New York Total Loss Sales Tax Settlement",
+      "defendant": "Esurance (Esurance Property & Casualty and affiliated insurers, including National General, Integon and Encompass Home and Auto)",
+      "category": "insurance",
+      "summary": "The plaintiff alleges Esurance did not pay the full state and local sales tax owed under its New York auto policies when it settled total loss vehicle claims on an actual-cash-value basis.",
+      "who_qualifies": "People who, between February 7, 2018 and September 14, 2026, had a New York auto policy underwritten by Esurance or a listed affiliate (including National General, Integon and Encompass Home and Auto), had a claim settled as a total loss on an actual-cash-value basis, and were not paid the full applicable New York sales tax.",
+      "qualifying_period_text": "Total loss claims between February 7, 2018 and September 14, 2026",
+      "qualifying_start": "2018-02-07",
+      "qualifying_end": "2026-09-14",
+      "states": [
+        "NY"
+      ],
+      "proof_required": "none",
+      "proof_note": "Online filing uses the Claim ID from the notice, or your last name plus the Esurance policy number or total loss claim number.",
+      "payout_text": "Owned or financed vehicles: 100% of the sales tax at an agreed average rate of 8%, less any prior sales tax payments; leased vehicles: 65%.",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": null,
+      "claim_deadline": "2027-02-22",
+      "final_hearing": "2027-01-22",
+      "claim_url": "https://esurancenysalestaxsettlement.com/claim",
+      "source_url": "https://esurancenysalestaxsettlement.com/",
+      "administrator": "Epiq",
+      "court_case": "Katz v. Esurance Prop. & Cas. Ins. Co., Case No. 1:24-CV-955-JAM (E.D.N.Y.)",
+      "brands": [
+        "Esurance",
+        "National General",
+        "Encompass"
+      ],
+      "tags": [
+        "insurance",
+        "car"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "amazon-return-policy-refunds-2027",
+      "title": "Amazon Returns and Refunds Settlement",
+      "defendant": "Amazon.com, Inc.",
+      "category": "retail-pricing",
+      "summary": "The lawsuit alleges that some of Amazon's return policies and practices broke Washington consumer protection and other laws, leaving customers without refunds or re-charged for returned items. Amazon denies the allegations and any wrongdoing.",
+      "who_qualifies": "People who started a return or asked for a refund for a physical product sold through Amazon.com and received in the U.S. during the class period, and who wrongly got no refund, a late or incorrect refund, or were later wrongly charged for the returned item. Subclass A members are paid automatically; Subclass B members must file a claim.",
+      "qualifying_period_text": "Products purchased from September 5, 2017 to February 12, 2026",
+      "qualifying_start": "2017-09-05",
+      "qualifying_end": "2026-02-12",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "Subclass A is paid automatically with no claim form. Subclass B must submit a claim form (with any supporting documentation) showing it is more likely than not that a refund is owed; notices carry a Notice ID.",
+      "payout_text": "$309.5 million common fund: 92.7% of the net fund goes to Subclass A as direct payments of unpaid transaction amounts plus an interest-related amount; 7.3% is shared among Subclass B members who submit valid claims, in proportion to their unpaid transaction amounts.",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": 309500000,
+      "claim_deadline": "2027-03-09",
+      "final_hearing": "2027-06-21",
+      "claim_url": "https://www.returnsettlement.com/submit-claim",
+      "source_url": "https://www.returnsettlement.com/",
+      "administrator": "Angeion Group",
+      "court_case": "In re: Amazon Return Policy Litigation, Case No. 2:23-cv-01372-JNW, United States District Court for the Western District of Washington",
+      "brands": [
+        "Amazon"
+      ],
+      "tags": [
+        "online-shopping"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "colibri-group-video-privacy-2026",
+      "title": "Colibri Group Video Privacy Settlement",
+      "defendant": "Colibri Group, LLC",
+      "category": "privacy",
+      "summary": "The lawsuit alleges that tracking pixels on Colibri Group's education websites disclosed information identifying customers, together with the prerecorded video content they bought or subscribed to, to third parties such as Meta and TikTok without consent, in violation of the Video Privacy Protection Act. Colibri Group denies that it did anything wrong.",
+      "who_qualifies": "People who bought or subscribed to products or services containing prerecorded video from elitelearning.com, homeceuconnection.com, colibrirealestate.com, mckissock.com or fhea.com between October 25, 2022 and June 4, 2026 and who appear on the Settlement Class List (547,514 people, each sent an email or postcard notice).",
+      "qualifying_period_text": "Purchases or subscriptions between October 25, 2022 and June 4, 2026",
+      "qualifying_start": "2022-10-25",
+      "qualifying_end": "2026-06-04",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "No proof of purchase is needed, but claims can only be filed online with the LoginID and PIN from the email or postcard notice, and only people on the Settlement Class List qualify.",
+      "payout_text": "Equal share of the net fund; Class Counsel estimates approximately $51.00 to $102.00 per approved claimant",
+      "payout_min_usd": null,
+      "payout_max_usd": 102,
+      "fund_usd": 4313869,
+      "claim_deadline": "2027-03-12",
+      "final_hearing": "2027-02-11",
+      "claim_url": "https://cgvppaclassactionsettlement.com/form/claim/",
+      "source_url": "https://cgvppaclassactionsettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Damrau et al. v. Colibri Group, LLC, Case No. 4:24-cv-01441-JMD, United States District Court for the Eastern District of Missouri",
+      "brands": [
+        "Elite Learning",
+        "McKissock",
+        "Colibri Real Estate",
+        "HomeCEU",
+        "Fitzgerald Health Education Associates"
+      ],
+      "tags": [
+        "website-tracking",
+        "education"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "tenet-healthcare-tracking-pixel-2026",
+      "title": "Tenet Healthcare Website Tracking Pixel Settlement",
+      "defendant": "Tenet Healthcare Corporation",
+      "category": "privacy",
+      "summary": "The lawsuit alleges that Tenet Healthcare used third-party tracking technologies (\"tracking pixels\") on its websites and patient portals in a way that violates certain privacy laws. Tenet Healthcare denies that it did anything wrong.",
+      "who_qualifies": "People who, between January 1, 2017 and September 18, 2023, used a website or patient portal run by Tenet Healthcare or one of its affiliated (or formerly affiliated) hospitals and clinics to create a patient portal account, submit a web form, or check in to an urgent care or emergency room.",
+      "qualifying_period_text": "Used the websites, patient portals or Healthelife app between January 1, 2017 and September 18, 2023",
+      "qualifying_start": "2017-01-01",
+      "qualifying_end": "2023-09-18",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "No documents or explanation are needed for the $16 payment, but the online claim form opens only with the LoginID and PIN printed on the notice (the administrator will re-send them on request).",
+      "payout_text": "One-time $16.00 cash payment, plus two years of CyEx Privacy Shield Pro",
+      "payout_min_usd": 16,
+      "payout_max_usd": 16,
+      "fund_usd": null,
+      "claim_deadline": "2027-03-15",
+      "final_hearing": "2027-01-14",
+      "claim_url": "https://tenetpixelsettlement.com/form/claim/",
+      "source_url": "https://tenetpixelsettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Jane Doe v. AMISUB (SFH), Inc. d/b/a Saint Francis Hospital-Memphis, Case No. CT-3086-23, Circuit Court for Shelby County, Tennessee",
+      "brands": [
+        "Tenet Healthcare",
+        "Saint Francis Hospital-Memphis",
+        "Healthelife"
+      ],
+      "tags": [
+        "website-tracking",
+        "healthcare"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "liberty-mutual-safeco-texas-depreciation-2027",
+      "title": "Liberty Mutual and Safeco Texas Property Claim Depreciation Settlement",
+      "defendant": "Liberty Mutual Personal Insurance Company, Liberty Insurance Corporation and Safeco Insurance Company of Indiana",
+      "category": "insurance",
+      "summary": "The case is about whether Liberty Mutual and Safeco properly deducted nonmaterial (labor) depreciation when paying actual-cash-value claims for structural damage to Texas homes and property.",
+      "who_qualifies": "People with a personal (not commercial) Liberty Mutual or Safeco property policy in Texas who made a structural loss claim from May 25, 2020 through May 5, 2025 that was estimated with Xactimate or Symbility and had nonmaterial depreciation withheld from the actual-cash-value payment.",
+      "qualifying_period_text": "Structural loss claims from May 25, 2020 through May 5, 2025",
+      "qualifying_start": "2020-05-25",
+      "qualifying_end": "2025-05-05",
+      "states": [
+        "TX"
+      ],
+      "proof_required": "none",
+      "proof_note": "A completed and signed claim form is required; the amount is calculated from the insurer's claim records.",
+      "payout_text": "51.5% of the nonmaterial depreciation withheld and not subsequently paid, plus simple interest of 4.875%; or $25 to $500 by schedule where all withheld depreciation was later paid.",
+      "payout_min_usd": 25,
+      "payout_max_usd": null,
+      "fund_usd": null,
+      "claim_deadline": "2027-03-17",
+      "final_hearing": "2026-12-17",
+      "claim_url": "https://www.cortinasdepreciationsettlement.com/",
+      "source_url": "https://www.cortinasdepreciationsettlement.com/",
+      "administrator": "Epiq",
+      "court_case": "Walter v. Meridian Security Ins. Co., Case No. 26-CV-003624 (also captioned Cortinas v. Liberty), Court of Common Pleas, Franklin County, Ohio",
+      "brands": [
+        "Liberty Mutual",
+        "Safeco"
+      ],
+      "tags": [
+        "insurance"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "bigelow-tea-made-in-usa-new-york-2027",
+      "title": "Bigelow Tea \"Manufactured in the USA\" Settlement (New York)",
+      "defendant": "R.C. Bigelow, Inc.",
+      "category": "food-grocery",
+      "summary": "The lawsuit alleges Bigelow falsely and deceptively advertised certain boxed teas as \"Manufactured in the USA\". Bigelow denies the allegations and agreed to settle to avoid further litigation.",
+      "who_qualifies": "People who bought covered 18/20-count boxes of Bigelow tea (including Earl Grey, Green Tea, Constant Comment, Vanilla Chai, Cozy Chamomile, Lemon Ginger, Sweet Dreams and others) labelled \"Manufactured in the USA 100% American Family Owned\" at a retail store in New York during the class period.",
+      "qualifying_period_text": "Purchases at a New York retail store from February 20, 2020 to August 5, 2021",
+      "qualifying_start": "2020-02-20",
+      "qualifying_end": "2021-08-05",
+      "states": [
+        "NY"
+      ],
+      "proof_required": "optional",
+      "proof_note": "Up to $10 without proof of purchase; up to $20 with a receipt or similar proof. One payment per household. Amounts can be adjusted pro rata.",
+      "payout_text": "Up to $10 without proof of purchase or up to $20 with proof, depending on the number of boxes bought; may be reduced pro rata, or increased pro rata up to a maximum of $20 (no proof) or $40 (with proof).",
+      "payout_min_usd": null,
+      "payout_max_usd": 40,
+      "fund_usd": 2500000,
+      "claim_deadline": "2027-03-29",
+      "final_hearing": "2027-06-28",
+      "claim_url": "https://www.nyteaclassaction.com/claim",
+      "source_url": "https://www.nyteaclassaction.com/faq",
+      "administrator": "JND Legal Administration",
+      "court_case": "Newton, et al. v. R.C. Bigelow, Inc., Case No. 2:22-cv-05660-LDH-SIL, United States District Court for the Eastern District of New York",
+      "brands": [
+        "Bigelow",
+        "Constant Comment"
+      ],
+      "tags": [
+        "grocery-food",
+        "beverages"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "prageru-video-privacy-2026",
+      "title": "PragerU Video Privacy Settlement",
+      "defendant": "Prager University Foundation",
+      "category": "privacy",
+      "summary": "The lawsuit concerns PragerU's use of third-party tracking pixels on its web pages, which the plaintiffs claim violated the Video Privacy Protection Act. PragerU denies that it did anything wrong.",
+      "who_qualifies": "People in the United States who created an account on the PragerU website and then watched a video on that website at any time between May 5, 2023 and May 5, 2025.",
+      "qualifying_period_text": "Watched a video on the PragerU website between May 5, 2023 and May 5, 2025",
+      "qualifying_start": "2023-05-05",
+      "qualifying_end": "2025-05-05",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "No documents are mentioned, but the online claim form opens only with the LoginID and PIN printed on the notice (the administrator will re-send them on request).",
+      "payout_text": "Equal share of the net fund; currently estimated at approximately $250.00 per claimant",
+      "payout_min_usd": null,
+      "payout_max_usd": 250,
+      "fund_usd": 600000,
+      "claim_deadline": "2027-03-30",
+      "final_hearing": "2027-06-07",
+      "claim_url": "https://prageruvppasettlement.com/form/claim/",
+      "source_url": "https://prageruvppasettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Chandra et al. v. Prager University Foundation, Case No. 2:25-cv-03984-MCS-SK, United States District Court for the Central District of California",
+      "brands": [
+        "PragerU"
+      ],
+      "tags": [
+        "website-tracking",
+        "streaming"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "hyundai-kia-multistate-immobilizer-theft-2027",
+      "title": "Hyundai and Kia Multistate Immobilizer Theft Settlement",
+      "defendant": "Hyundai and Kia",
+      "category": "auto",
+      "summary": "A multistate settlement covering 2011-2022 Hyundai and Kia vehicles built without engine immobilizers, which were targeted by a theft method spread on social media. It offers a free hardware upgrade and payments for thefts or attempted thefts that happened after the anti-theft software upgrade.",
+      "who_qualifies": "Owners and lessees of eligible 2011-2022 Hyundai or Kia vehicles not factory-equipped with an immobilizer whose vehicle was stolen or had an attempted theft on or after April 29, 2025 (and before the zinc sleeve was installed or March 31, 2027, whichever is earlier), where the software upgrade was already installed or an upgrade appointment was scheduled at the time.",
+      "qualifying_period_text": "Theft or attempted theft on or after April 29, 2025 and before March 31, 2027",
+      "qualifying_start": "2025-04-29",
+      "qualifying_end": "2027-03-31",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "The claim form lists the documents required for each benefit type. Funds are limited and paid on a rolling basis until exhausted.",
+      "payout_text": "Up to $4,500 for a total loss or up to $2,250 for partial loss; up to $375 for reasonable expenses related to a qualifying theft attempt.",
+      "payout_min_usd": null,
+      "payout_max_usd": 4500,
+      "fund_usd": null,
+      "claim_deadline": "2027-03-31",
+      "final_hearing": null,
+      "claim_url": "https://www.hkmultistateimmobilizersettlement.com/submit-claim",
+      "source_url": "https://www.hkmultistateimmobilizersettlement.com/faqs",
+      "administrator": null,
+      "court_case": null,
+      "brands": [
+        "Hyundai",
+        "Kia"
+      ],
+      "tags": [
+        "car"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "glenn-beck-cruise-refund-2027",
+      "title": "Glenn Beck Cruise Thru History Refund Settlement",
+      "defendant": "Project Neptune, LLC, et al.",
+      "category": "travel",
+      "summary": "A settlement for people who bought tickets for the Glenn Beck Cruise Thru History, scheduled to depart March 24, 2020, and did not receive a full refund after it was cancelled.",
+      "who_qualifies": "Anyone who purchased one or more tickets for the Glenn Beck Cruise Thru History scheduled to depart March 24, 2020 (including Insider, VIP and Inner Circle packages) and did not receive a full cash refund.",
+      "qualifying_period_text": "Tickets for the cruise scheduled to depart March 24, 2020",
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "Claim must include proof of purchase showing number of tickets, purchase date and amount paid, plus proof of any credit or refund received.",
+      "payout_text": "Amount paid for tickets, less any credit or other compensation received; pro rata share if total claims exceed the $800,000 fund.",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": 800000,
+      "claim_deadline": "2027-04-01",
+      "final_hearing": "2027-01-11",
+      "claim_url": "https://www.cruiserefundsettlement.com/submit-claim",
+      "source_url": "https://www.cruiserefundsettlement.com/",
+      "administrator": "Angeion Group",
+      "court_case": "Garritty v. Project Neptune, LLC, et al., Case No. 250907398, Third Judicial District Court, Salt Lake County, State of Utah",
+      "brands": [
+        "Glenn Beck Cruise Thru History",
+        "CruiseBuilder"
+      ],
+      "tags": [
+        "travel-airline"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "iheartmedia-data-breach-2024",
+      "title": "iHeartMedia Data Incident Settlement",
+      "defendant": "iHeartMedia + Entertainment, Inc.",
+      "category": "data-breach",
+      "summary": "The lawsuit alleges that a December 2024 cyberattack on iHeart's computer systems exposed files containing personal information such as names, Social Security numbers, financial account and health information. iHeart denies it did anything wrong.",
+      "who_qualifies": "Living individuals residing in the United States who were sent a notice by iHeartMedia that their private information may have been impacted in the December 2024 data incident.",
+      "qualifying_period_text": "Data incident in or around December 2024",
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "The online claim form needs the LoginID and PIN from the notice sent to class members (the administrator can resend them). No loss documents are needed for the alternative cash payment; documented losses up to $5,000 need proof.",
+      "payout_text": "Documented losses up to $5,000; or an alternative cash payment expected to be $100; California residents may also claim a statutory payment expected to be $100. Two years of three-bureau credit monitoring.",
+      "payout_min_usd": null,
+      "payout_max_usd": 5000,
+      "fund_usd": 750000,
+      "claim_deadline": "2027-04-06",
+      "final_hearing": "2027-04-21",
+      "claim_url": "https://ihmdatasettlement.com/form/claim/",
+      "source_url": "https://ihmdatasettlement.com/faq/",
+      "administrator": "Simpluris",
+      "court_case": "Del Castillo v. iHeartMedia + Entertainment, Inc., Case No. 5:25-cv-00538, U.S. District Court for the Western District of Texas, San Antonio Division",
+      "brands": [
+        "iHeartMedia",
+        "iHeartRadio"
+      ],
+      "tags": [
+        "data-breach"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "hyundai-kia-airbag-control-unit-2027",
+      "title": "Hyundai and Kia Airbag Control Unit Settlement",
+      "defendant": "Hyundai Motor America, Kia America, Inc. and Hyundai Mobis",
+      "category": "auto",
+      "summary": "The lawsuit alleges certain Hyundai and Kia vehicles contain ZF-TRW airbag control units that can fail from electrical overstress, which may stop airbags from deploying in a crash. The companies deny the allegations; the court granted final approval on October 8, 2025.",
+      "who_qualifies": "Anyone who, as of April 14, 2025, owns, leases, or previously owned or leased a covered Hyundai or Kia vehicle originally sold or leased in the US (certain 2011-2019 Sonata and Sonata Hybrid, 2018-2023 Kona, 2019-2021 Veloster, 2010-2013 Forte and Forte Koup, 2011-2020 Optima, 2011-2016 Optima Hybrid, 2011-2012 and 2014 Sedona). Eligibility is confirmed by VIN on the settlement site.",
+      "qualifying_period_text": "Owned or leased a class vehicle on or before April 14, 2025",
+      "qualifying_start": null,
+      "qualifying_end": "2025-04-14",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "optional",
+      "proof_note": "A residual payment claim needs only the claim form; reimbursement of recall-related out-of-pocket costs needs receipts, invoices or a signed affidavit.",
+      "payout_text": "Residual distribution payments of up to $350 for Recalled Vehicles and up to $150 for Unrecalled Vehicles; reimbursement of reasonable recall-related out-of-pocket expenses.",
+      "payout_min_usd": null,
+      "payout_max_usd": 350,
+      "fund_usd": 62100100,
+      "claim_deadline": "2027-04-08",
+      "final_hearing": "2025-09-29",
+      "claim_url": "https://www.acusettlement.com/hyundaikia/claim",
+      "source_url": "https://www.acusettlement.com/hyundaikia",
+      "administrator": "JND Legal Administration",
+      "court_case": "In re: ZF-TRW Airbag Control Units Products Liability Litigation, Case No. 2:19-ml-02905-JAK, U.S. District Court for the Central District of California",
+      "brands": [
+        "Hyundai",
+        "Kia"
+      ],
+      "tags": [
+        "car"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "natera-genetic-testing-billing-2027",
+      "title": "Natera Genetic Screening Test Billing Settlement",
+      "defendant": "Natera, Inc.",
+      "category": "other",
+      "summary": "The lawsuit concerns Natera's billing communications for its Panorama prenatal test and Horizon carrier screening, alleging patients were billed more than the amounts they were told to expect. Natera denies the allegations.",
+      "who_qualifies": "People in the United States who had Natera's Panorama noninvasive prenatal test or Horizon genetic carrier screening and were billed more than $249 (prenatal test without microdeletions) or $349 (prenatal test with microdeletions, or carrier screening) between July 10, 2019 and September 2, 2026.",
+      "qualifying_period_text": "Billed between July 10, 2019 and September 2, 2026",
+      "qualifying_start": "2019-07-10",
+      "qualifying_end": "2026-09-02",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "none",
+      "proof_note": "The payment tier depends on Natera's own records: class members whose out-of-pocket payment above $249/$349 appears in those records share 94.7% of the net fund pro rata; others are capped at $50.",
+      "payout_text": "Pro rata share of 94.7% of the Net Settlement Fund for claimants whose payment is shown in the company's records; other claimants receive a maximum payment not to exceed $50.",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": 9500000,
+      "claim_deadline": "2027-05-03",
+      "final_hearing": "2027-03-02",
+      "claim_url": "https://www.geneticscreeningtestsettlement.com/",
+      "source_url": "https://www.geneticscreeningtestsettlement.com/",
+      "administrator": "Kroll Settlement Administration",
+      "court_case": "Calcaterra v. Natera, Inc., Case No. 4:23-cv-06342-YGR, U.S. District Court for the Northern District of California",
+      "brands": [
+        "Natera",
+        "Panorama",
+        "Horizon"
+      ],
+      "tags": [
+        "healthcare",
+        "fees-pricing"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "family-dollar-ftc-pricing-gift-card-2027",
+      "title": "Family Dollar Shelf-Price Settlement (FTC and States)",
+      "defendant": "Family Dollar",
+      "category": "retail-pricing",
+      "summary": "The FTC and a group of states alleged that Family Dollar often charged customers more at the register than the prices shown on shelves, tags and ads. Family Dollar agreed to a $63 million settlement that includes $5 store gift cards for shoppers who file a claim.",
+      "who_qualifies": "Family Dollar customers nationwide who bought any item at Family Dollar between January 1, 2023 and October 1, 2026. Limited to one gift card per customer and four per household.",
+      "qualifying_period_text": "Purchases between January 1, 2023 and October 1, 2026",
+      "qualifying_start": "2023-01-01",
+      "qualifying_end": "2026-10-01",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "none",
+      "proof_note": "No receipt or proof of purchase. You confirm that you bought an item at Family Dollar in the qualifying period. Gift cards stop once the $40 million limit is reached, which can be before the deadline.",
+      "payout_text": "$5 Family Dollar store gift card, limited to one per customer and four per household, while the $40 million available for gift cards lasts.",
+      "payout_min_usd": 5,
+      "payout_max_usd": 5,
+      "fund_usd": 40000000,
+      "claim_deadline": "2027-05-31",
+      "final_hearing": null,
+      "claim_url": "https://fdpricingsettlement.com/",
+      "source_url": "https://fdpricingsettlement.com/faq",
+      "administrator": "Epiq",
+      "court_case": null,
+      "brands": [
+        "Family Dollar"
+      ],
+      "tags": [
+        "fees-pricing",
+        "grocery-food",
+        "household"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "toyota-lexus-hybrid-connector-2028",
+      "title": "Toyota and Lexus Hybrid Connector Settlement",
+      "defendant": "Toyota Motor Sales, U.S.A., Inc.",
+      "category": "auto",
+      "summary": "Plaintiffs allege certain Toyota and Lexus hybrids have defective connectors that attach the hybrid system power cables to the rear motor generator. The proposed settlement offers an extended warranty and reimbursement of past repair, towing, storage and rental costs.",
+      "who_qualifies": "Current and former owners and lessees of these vehicles distributed in the US and its territories: 2019-2024 RAV4 Hybrid AWD, 2021-2024 RAV4 Prime, 2020-2024 Highlander Hybrid AWD, 2021-2024 Sienna Hybrid AWD, 2021-2024 Venza Hybrid, 2022-2024 Lexus NX 350h and NX 450h+, 2023-2024 Crown, 2023-2024 Lexus RX 350h and 2024 Lexus RX 450h+.",
+      "qualifying_period_text": null,
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "Cash reimbursement needs repair orders, receipts or invoices plus proof of payment, and the Unique ID and PIN from the postcard notice for online filing. The 10-year extended warranty requires a dealer inspection instead of a claim.",
+      "payout_text": "Reimbursement of out-of-pocket costs for parts and labor to repair the condition, plus towing, storage and reasonable rental vehicle costs; extended warranty coverage for 10 years with no mileage limitation.",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": null,
+      "claim_deadline": "2028-03-27",
+      "final_hearing": "2027-02-25",
+      "claim_url": "https://www.toyotaconnectorsettlement.com/",
+      "source_url": "https://www.toyotaconnectorsettlement.com/",
+      "administrator": "Epiq",
+      "court_case": "Isenberg, et al. v. Toyota Motor Sales, U.S.A., Inc., et al., Case No. 2:22-cv-05673-JXN-ADS, U.S. District Court for the District of New Jersey",
+      "brands": [
+        "Toyota",
+        "Lexus",
+        "RAV4",
+        "Highlander",
+        "Sienna"
+      ],
+      "tags": [
+        "car"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "toyota-airbag-control-unit-2028",
+      "title": "Toyota Airbag Control Unit Settlement",
+      "defendant": "Toyota",
+      "category": "auto",
+      "summary": "The lawsuit alleges certain Toyota vehicles contain ZF-TRW airbag control units that are vulnerable to electrical overstress, which may cause airbags and other safety features to fail in a collision. Toyota denies the claims; the settlement is final and being implemented.",
+      "who_qualifies": "Anyone who owns, leases, or previously owned or leased a covered Toyota as of July 31, 2023: 2011-2019 Corolla, 2011-2013 Corolla Matrix, 2012-2018 Avalon, 2013-2018 Avalon Hybrid, 2012-2019 Tacoma, 2012-2017 Tundra and 2012-2017 Sequoia. Eligibility is confirmed with the VIN lookup on the settlement site.",
+      "qualifying_period_text": "Owned or leased a subject vehicle as of July 31, 2023",
+      "qualifying_start": null,
+      "qualifying_end": "2023-07-31",
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "optional",
+      "proof_note": "Registering for the residual distribution payment needs only the registration/claim form; reimbursement of recall-related out-of-pocket expenses needs supporting documentation.",
+      "payout_text": "Residual distribution payment of up to $250 from funds remaining after out-of-pocket reimbursements; reimbursement of certain reasonable recall-related out-of-pocket expenses.",
+      "payout_min_usd": null,
+      "payout_max_usd": 250,
+      "fund_usd": 78500000,
+      "claim_deadline": "2028-12-11",
+      "final_hearing": "2023-11-16",
+      "claim_url": "https://www.airbagcontrolunitsettlement.com/",
+      "source_url": "https://www.airbagcontrolunitsettlement.com/",
+      "administrator": "Kroll Settlement Administration",
+      "court_case": "In Re: ZF-TRW Airbag Control Units Products Liability Litigation, Case No. 2:19-ml-02905, U.S. District Court for the Central District of California",
+      "brands": [
+        "Toyota"
+      ],
+      "tags": [
+        "car"
+      ],
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "certainteed-fiberglass-horizon-shingles-2030",
+      "title": "CertainTeed Fiberglass Horizon Shingles Settlement",
+      "defendant": "CertainTeed LLC",
+      "category": "housing",
+      "summary": "Building owners alleged that CertainTeed's Horizon brand fiberglass asphalt roofing shingles were defective, causing damage and economic loss. CertainTeed disputes the allegations; the court approved the settlement in January 2023 and claims stay open until 2030.",
+      "who_qualifies": "Individuals or entities that own a building in the United States on which CertainTeed Fiberglass Horizon shingles were installed between 1995 and 2010, are eligible under the shingles' limited warranty, and whose shingles show Qualifying Damage as the settlement defines it.",
+      "qualifying_period_text": "Shingles installed between 1995 and 2010",
+      "qualifying_start": null,
+      "qualifying_end": null,
+      "states": [
+        "ALL"
+      ],
+      "proof_required": "required",
+      "proof_note": "A complete claims package demonstrating Qualifying Damage must be submitted to CertainTeed; the claim form lists what to send.",
+      "payout_text": "$40.00 per roofing square for the Replacement Area, prorated by the age of the warranty, plus five additional years of warranty coverage for eligible claims.",
+      "payout_min_usd": null,
+      "payout_max_usd": null,
+      "fund_usd": null,
+      "claim_deadline": "2030-03-02",
+      "final_hearing": "2022-12-22",
+      "claim_url": "https://www.fiberglasshorizonsettlement.com/",
+      "source_url": "https://www.fiberglasshorizonsettlement.com/",
+      "administrator": "Horizon Settlement Administrator (CertainTeed Roofing)",
+      "court_case": "Segebarth, et al. v. CertainTeed LLC, Civil Action No. 2:19-cv-05500-PD, United States District Court for the Eastern District of Pennsylvania",
+      "brands": [
+        "CertainTeed",
+        "Horizon shingles"
+      ],
+      "tags": [
+        "household"
+      ],
+      "last_verified": "2026-12-23"
+    }
+  ]
+}
